@@ -1,2 +1,8 @@
-# E-Learning
-A full-stack e-Learning platform built with MERN stack featuring user authentication, course management, video lectures, and quizzes. Includes REST APIs (Node.js &amp; Express), MongoDB for database, and a responsive React frontend for seamless learning experience.
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
